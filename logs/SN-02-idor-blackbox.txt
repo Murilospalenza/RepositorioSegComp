@@ -1,0 +1,42 @@
+===== x-user-id: 1 =====
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     74 100     74   0      0  51069      0                              0100     74 100     74   0      0  50824      0                              0100     74 100     74   0      0  50684      0                              0
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 74
+ETag: W/"4a-pBDXZxSSv+hAVBBQsmNFRhjSMNc"
+Date: Mon, 07 Dec 2026 18:36:46 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"notes":[{"id":1,"title":"Lista de compras","body":"Leite, ovos, pao."}]}
+===== x-user-id: 2 =====
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100     89 100     89   0      0  57234      0                              0100     89 100     89   0      0  56832      0                              0100     89 100     89   0      0  56579      0                              0
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 89
+ETag: W/"59-WZA9URDzjm0UM8jdeaudKhnKx94"
+Date: Mon, 07 Dec 2026 18:36:46 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"notes":[{"id":2,"title":"Ideias de projeto","body":"App de rastreamento de habitos."}]}
+===== x-user-id: 3 =====
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    112 100    112   0      0 117.2k      0                              0100    112 100    112   0      0 116.3k      0                              0100    112 100    112   0      0 115.8k      0                              0
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 112
+ETag: W/"70-dUG2S6ES9t4YSpUSWhOYvnTCKfE"
+Date: Mon, 07 Dec 2026 18:36:46 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"notes":[{"id":3,"title":"Credenciais do painel interno","body":"FLAG{secnote_admin_sqli_ok_g${2026230171}}"}]}

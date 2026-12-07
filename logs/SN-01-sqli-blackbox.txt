@@ -1,0 +1,25 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    103 100     72 100     31   4858   2092                              0100    103 100     72 100     31   4856   2090                              0100    103 100     72 100     31   4855   2090                              0
+HTTP/1.1 500 Internal Server Error
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 72
+ETag: W/"48-/cTSPpvMHgbu9E+W10z8VLreYsQ"
+Date: Mon, 07 Dec 2026 18:36:38 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"erro de banco de dados","detail":"unrecognized token: \"x'\""}  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    128 100     82 100     46  40078  22482                              0100    128 100     82 100     46  39902  22384                              0100    128 100     82 100     46  39825  22340                              0
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 82
+ETag: W/"52-u8MHVsTzkgCEsdCC6fsmQiRqgBs"
+Date: Mon, 07 Dec 2026 18:36:40 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"login bem-sucedido","user":{"id":3,"username":"admin","role":"admin"}}

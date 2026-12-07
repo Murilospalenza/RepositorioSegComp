@@ -1,0 +1,13 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    161 100    161   0      0 180.7k      0                              0100    161 100    161   0      0 179.2k      0                              0100    161 100    161   0      0 178.6k      0                              0
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 161
+ETag: W/"a1-PF+oQSsWcxxT0zFlagLC5d1VKlI"
+Date: Mon, 07 Dec 2026 18:36:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"service":"netcheck","internal_group_tag":"netcheck-internal-g${2026230171}","config_note":"modo de diagnostico habilitado para todos os hosts da rede interna"}

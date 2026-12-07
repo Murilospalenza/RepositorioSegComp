@@ -1,0 +1,6 @@
+GET /api/status -> 200
+GET /status -> 404
+GET /health -> 404
+GET /api/health -> 404
+GET /admin -> 404
+GET /api/debug -> 404

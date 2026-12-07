@@ -1,0 +1,1 @@
+SecNote API - endpoints: POST /api/login {username, password}, GET /api/notes (header x-user-id)
